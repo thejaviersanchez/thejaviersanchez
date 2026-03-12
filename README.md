@@ -5,7 +5,7 @@ Coming soon...
 
 ## ⚠️ Vulnerability Management Projects
 
-- **[Vulnerability Management Program Implementation](https://github.com/thejaviersanchez/vulnerability-management-program)**
+- **[Vulnerability Management Program Implementation](https://github.com/thejaviersanchez/vulnerability-management-project)**
 - **[Programmatic Vulnerability Remediations (PowerShell and BASH)](https://github.com/thejaviersanchez/programmatic-vulnerability-remediations)**
 
 ## 🚨 Threat Hunting and Security Operations
